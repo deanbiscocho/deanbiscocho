@@ -2,6 +2,7 @@
 
 - 📫 How to reach me: deanbiscocho@gmail.com
 - 🔭 Check out my latest writing on Medium.com: https://medium.com/@deanbiscocho
+- 🎥 I make video content for the developer community: https://www.youtube.com/@Codesmith/shorts
 
 
 
