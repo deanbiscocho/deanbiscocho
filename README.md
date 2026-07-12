@@ -1,22 +1,7 @@
 ### Hi there. I'm Dean. 👋
 
+Full-stack engineer working across .NET 8 / C# on the backend and React / TypeScript on the front. I ship production APIs, third-party integrations (Salesforce, PeopleSoft, Salsify), and internal tooling.
+
 - 📫 How to reach me: deanbiscocho@gmail.com
-- 🔭 Check out my latest writing on Medium.com: https://medium.com/@deanbiscocho
-- 🎥 I make video content for the developer community: https://www.youtube.com/@Codesmith/shorts
-
-
-
-<!--
-**deanbiscocho/deanbiscocho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔧 Currently building: [QueryIQ](https://www.query-iq.com/), an open-source PostgreSQL monitoring tool
+- 🌐 Portfolio: [deanbiscocho.com](https://www.deanbiscocho.com/)
